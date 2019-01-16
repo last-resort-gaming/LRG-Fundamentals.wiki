@@ -1,0 +1,39 @@
+###LR_fnc_makeIED###
+**Author: Mokka**
+###Description:###
+Sets up a given object as an IED. The explosive will be armed and primed for detonation if any player comes within the given radius. The explosives will detonate roughly after the time given has passed. The detonation may also produce smaller secondary detonations.
+###Syntax:###
+```
+#!sqf
+[_object, _detonationTime, _proximityRadius, _secondaries, _announce, _announceInterval, _requireDefusalKit] call LR_fnc_makeIED;
+
+```
+
+###Parameters:###
+```
+#!sqf
+_object - The object which shall be initialized as an IED
+_detonationTime - The time in seconds after which the explosives will go off once armed
+_proximityRadius - The IED will be armed if any player comes closer to the vehicle than this radius (in metres)
+_secondaries - Set to true to have the detonation of the IED also produce a random amount of secondary explosions around the main detonation
+_announce - Set to true to enable announcements about the state of the IED
+_announceInterval - The interval in seconds in which players should be informed about the time left
+_requireDefusalKit - Set to true to require players to have a defusal kit on them in order to defuse the IED
+
+```
+
+###Examples:###
+```
+#!sqf
+Example 1:		
+	[
+		this,
+		120,
+		20,
+		true,
+		true,
+		30,
+		true
+	] call LR_fnc_makeIED;
+
+```
