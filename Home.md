@@ -16,7 +16,9 @@ If you're unsure what to do or have an concerns or issues with these changes, le
 
 # What is LRG Fundamentals?
 [LRG Fundamentals - Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1448755472)
+
 [Last Resort Gaming](https://www.lastresortgaming.net)
+
 [Discord](https://www.Discord.lastresortgaming.net)
 
 
