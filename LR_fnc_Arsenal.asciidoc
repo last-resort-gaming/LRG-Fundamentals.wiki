@@ -1,0 +1,29 @@
+###LR_fnc_Arsenal###
+**Author: MitchJC**
+###Description:###
+Fills Arsenal with predefined equipment dependent on _Type. Each Arsenal can be a different type and have a different duration. 
+###Syntax:###
+```
+#!sqf
+[_object, _type, _Duration] call LR_fnc_Arsenal;
+
+```
+
+###Parameters:###
+```
+#!sqf
+
+_object - Object the Ammobox is applied to.  <OBJECT>
+_type- Type of Ammobox, can be "VANILLA", "RHS" or "3CB". <STRING>
+_Duration- How long in minutes until the Ammobox is removed. 0 makes it permanent. <NUMBER>
+```
+
+###Examples:###
+```
+#!sqf
+	Example 1:	[this] call LR_fnc_Arsenal;
+	Example 2:	[this, "3CB", 50] call LR_fnc_Arsenal;
+	Example 3:	[this, "VANILLA"] call LR_fnc_Arsenal;
+	Example 4:	[MyArsenalName, "RHS", 0] call LR_fnc_Arsenal;
+
+```
