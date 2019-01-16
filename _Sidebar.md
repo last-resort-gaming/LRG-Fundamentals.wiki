@@ -1,5 +1,1 @@
 [Discord](https://www.Discord.lastresortgaming.net)
-[Discord](https://www.Discord.lastresortgaming.net)
-[Discord](https://www.Discord.lastresortgaming.net)
-[Discord](https://www.Discord.lastresortgaming.net)
-[Discord](https://www.Discord.lastresortgaming.net)
