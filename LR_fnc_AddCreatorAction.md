@@ -16,9 +16,13 @@ While this may not seem obviously useful for most of you this new system allows 
 
 
 `_title - The globally unique identifier of the action`
+
 `_name - The name of the action as shown to players`
+
 `_statement - The code executed upon calling the action, the following params are available: [_target, `
+
 `_caller, _args]`
+
 `_args - Arguments for the statement script`
 
 
