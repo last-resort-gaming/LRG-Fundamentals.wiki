@@ -17,7 +17,7 @@ Adds Hold AddActions to a Laptop. Can be placed in the init field of a laptop or
 
 ### Examples:
 
-	Example 1:	`[this] call LR_fnc_LaptopHoldActions;`
-	Example 2:	`[MyLaptopName] call LR_fnc_LaptopHoldActions;`
-	Example 3:	`[this, "Download the Intel"] call LR_fnc_LaptopHoldActions;`
-	Example 4;	`[this, "Trigger the Alarm", 5, "A3\Sounds_F\sfx\alarm_blufor.wss"] call LR_fnc_LaptopHoldActions;`
+	Example 1:	[this] call LR_fnc_LaptopHoldActions;
+	Example 2:	[MyLaptopName] call LR_fnc_LaptopHoldActions;
+	Example 3:	[this, "Download the Intel"] call LR_fnc_LaptopHoldActions;
+	Example 4:	[this, "Trigger the Alarm", 5, "A3\Sounds_F\sfx\alarm_blufor.wss"] call LR_fnc_LaptopHoldActions;
