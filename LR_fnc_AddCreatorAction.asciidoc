@@ -30,8 +30,6 @@ None
 ### Examples: ###
 
 ```
-#!sqf
-
 	[
 		"MissionStart",
 		"Start Mission",
