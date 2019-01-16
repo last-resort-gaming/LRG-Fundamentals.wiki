@@ -1,0 +1,29 @@
+###LR_fnc_Ammobox###
+**Author: MitchJC**
+###Description:###
+Fills an Ammobox with predefined equipment dependent on _Type. Each Ammobox can be a different type and have a different duration.  This function is almost identical to LR_fnc_Arsenal, only the items in the container change.
+###Syntax:###
+```
+#!sqf
+[_object, _type, _Duration] call LR_fnc_Ammobox;
+
+```
+
+###Parameters:###
+```
+#!sqf
+
+_object - Object the Ammobox is applied to.  <OBJECT>
+_type- Type of Ammobox, can be "VANILLA", "RHS" or "3CB". <STRING>
+_Duration- How long in minutes until the Ammobox is removed. 0 makes it permanent. <NUMBER>
+```
+
+###Examples:###
+```
+#!sqf
+	Example 1:	[this] call LR_fnc_Ammobox;
+	Example 2:	[this, "3CB", 50] call LR_fnc_Ammobox;
+	Example 3:	[this, "VANILLA"] call LR_fnc_Ammobox;
+	Example 4:	[MyAmmoCrate, "RHS", 0] call LR_fnc_Ammobox;
+
+```
