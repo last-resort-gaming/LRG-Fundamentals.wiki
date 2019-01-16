@@ -1,0 +1,29 @@
+###LR_fnc_MedicalFacility###
+**Author: MitchJC**
+###Description:###
+Creates an area around _object where players are healed or revived after a time delay.
+###Syntax:###
+```
+#!sqf
+[_object, _length, _width, _height] call LR_fnc_MedicalFacility;
+
+```
+
+###Parameters:###
+```
+#!sqf
+_object - Object the MedicalFacility is created on.  <OBJECT>
+_length - Length of Area. <NUMBER>
+_Width - Width of Area. <NUMBER>
+_Height- Height of Area. <NUMBER>
+
+```
+
+###Examples:###
+```
+#!sqf
+Example 1:  [this] call LR_fnc_MedicalFacility;    
+Example 2:  [this, 10, 5, 5] call LR_fnc_MedicalFacility;
+Example 3:  [MyMedicalBuilding, 10, 5, 5] call LR_fnc_MedicalFacility;
+
+```
