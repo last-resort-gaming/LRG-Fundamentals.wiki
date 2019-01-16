@@ -9,11 +9,10 @@ Adds Hold AddActions to a Laptop. Can be placed in the init field of a laptop or
 
 
 ### Parameters:
-
-`	_object - Object the addaction is applied to.  <OBJECT>
+	_object - Object the addaction is applied to.  <OBJECT>
 	_title - The name of the addaction, visable to players. <STRING>
 	_time - How long the action must be held to complete. <NUMBER>
-	_sound -  Path to Sound file. only A3 sound files supported.`
+	_sound -  Path to Sound file. only A3 sound files supported.
 
 ### Examples:
 
