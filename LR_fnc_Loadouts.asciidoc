@@ -1,0 +1,49 @@
+###LR_fnc_Loadouts###
+**Author: MitchJC**
+###Description:###
+Used to give selected player a predefined loadout from LRG Fundamentals.
+###Syntax:###
+```
+#!sqf
+[_unit, _Loadout] call LR_fnc_Loadouts;
+```
+
+###Parameters:###
+```
+#!sqf
+_unit - Player the setup is applied to.  <OBJECT>
+_Loadout - The Predefined loadout to apply to the player. <STRING>
+
+```
+
+###Examples:###
+```
+#!sqf
+	Example 1:	[this, "3CB Medic" call LR_fnc_Loadouts;
+	Example 2:	[this, "3CB Sniper"] call LR_fnc_Loadouts;
+
+```
+###Available Loadouts:###
+```
+#!sqf
+"3CB Mission"
+"3CB Mitch"
+"3CB Jason"
+"3CB Zero"
+"3CB FAC"
+"3CB SC"
+"3CB Eng"
+"3CB MG"
+"3CB RO"
+"3CB Medic"
+"3CB MM"
+"3CB Crew"
+"3CB Pilot"
+"3CB STL"
+"3CB SFAC"
+"3CB SMedic"
+"3CB Sniper"
+"3CB Spotter"
+```
+
+This function is designed to be called with [LR_fnc_ConfigPlayer](https://bitbucket.org/MitchJC/lrg-fundamentals/wiki/LR_fnc_ConfigPlayer) but can also be executed independently.
