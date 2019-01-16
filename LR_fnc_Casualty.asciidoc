@@ -1,0 +1,25 @@
+###LR_fnc_Casualty###
+**Author: MitchJC**
+###Description:###
+Used to set an AI to a triage state via hold add actions.
+###Syntax:###
+```
+#!sqf
+[_object] call LR_fnc_Casualty;
+
+```
+
+###Parameters:###
+```
+#!sqf
+
+_object - Object the addaction is applied to.  <OBJECT>
+```
+
+###Examples:###
+```
+#!sqf
+Example 1:  [this] call LR_fnc_Casualty;
+Example 2:  [MyCasualty] call LR_fnc_Casualty;
+
+```
