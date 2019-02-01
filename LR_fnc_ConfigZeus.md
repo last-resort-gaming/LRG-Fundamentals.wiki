@@ -7,7 +7,7 @@ This Function is automatically called by a Game Master Module if it has the "_LR
 This function provides the following functionality:
 
 * Sets the difficulty settings of any Zeus placed AI to those defined in LRG AI
-* Enables Dynamic Simulation on Zeus placed AI - Dynamic Sim must be enabled in Attributes - Performance for this have an effect.
+* Enables [Dynamic Simulation](https://community.bistudio.com/wiki/enableDynamicSimulation) on Zeus placed units - The [Dynamic Simulation System](https://community.bistudio.com/wiki/enableDynamicSimulationSystem)must be enabled in Attributes - Performance for this have an effect.
 
 
 ## Syntax:
