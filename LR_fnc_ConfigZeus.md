@@ -1,23 +1,25 @@
-###LR_fnc_ConfigZeus###
+# LR_fnc_ConfigZeus
 **Author: MitchJC**
-###Description:###
+
+## Description:
 Used to configure a Zeus Module. Ensures that any AI placed down by that Zeus have Dynamic Sim enabled and their difficulty settings configured to the LRG Default. 
-###Syntax:###
-```
-#!sqf
-[_object] call LR_fnc_ConfigZeus;
 
-```
+## Syntax:
 
-###Parameters:###
-```
-#!sqf
+
+`[_object] call LR_fnc_ConfigZeus;`
+
+
+
+## Parameters:
+
 _object - Zeus Module to apply the function to.  <OBJECT>
-```
 
 ###Examples:###
-```
-#!sqf
-Example 1:	[this] call LR_fnc_ConfigZeus;
 
-```
+
+`Example 1:	[this] call LR_fnc_ConfigZeus;`
+
+
+
+image::https://i.ibb.co/c8z7R3b/image.png[Config Zeus]
