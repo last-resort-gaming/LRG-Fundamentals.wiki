@@ -2,7 +2,13 @@
 **Author: MitchJC**
 
 ## Description:
-Used to configure a Zeus Module. Ensures that any AI placed down by that Zeus have Dynamic Sim enabled and their difficulty settings configured to the LRG Default. This Function is automatically called by a Game Master Module placed if it has;
+This Function is automatically called by a Game Master Module if it has the > LRG Fundamentals: Config Zeus checkbox enabled.
+
+This function provides the following functionality:
+
+* Sets the difficulty settings of any Zeus placed AI to those defined in LRG AI
+* Enables Dynamic Simulation on Zeus placed AI - Dynamic Sim must be enabled in Attributes - Performance for this have an effect.
+
 
 ## Syntax:
 
