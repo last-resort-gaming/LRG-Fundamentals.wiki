@@ -22,4 +22,4 @@ _object - Zeus Module to apply the function to.  <OBJECT>
 
 
 
-image::https://i.ibb.co/c8z7R3b/image.png[Config Zeus]
+[url=https://ibb.co/ykLbKPh][img]https://i.ibb.co/c8z7R3b/image.png[/img][/url]
