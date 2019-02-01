@@ -2,7 +2,7 @@
 **Author: MitchJC**
 
 ## Description:
-This Function is automatically called by a Game Master Module if it has the > LRG Fundamentals: Config Zeus checkbox enabled. This only applies to that Zeus. It can also be called manually using the Syntax below, although this is for backwards compatibility only. Mission makers should only use the checkbox from now on.
+This Function is automatically called by a Game Master Module if it has the "_LRG Fundamentals: Config Zeus_" checkbox enabled. This only applies to that Zeus. It can also be called manually using the Syntax below, although this is for backwards compatibility only. Mission makers should only use the checkbox from now on.
 
 This function provides the following functionality:
 
