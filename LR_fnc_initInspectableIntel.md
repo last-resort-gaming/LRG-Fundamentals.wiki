@@ -24,18 +24,18 @@ _notifySide - Optional: Notify the player's side through systemChat? (default: n
 
 ## Examples:
 
-[
-	this,
-	[
-		"data\images\example.paa",
-		"data\images\example_small.paa",
-		[
-			"Intel Report Nr 332-Charlie",
-			"Lorem Ipsum dolor sit amet, etc etc"
-		],
-		"Lorem Ipsum",
-		"Search Files",
-		west,
-		true
-	]
-] call LR_fnc_initInspectableIntel;
+`	[`
+	`this,`
+	`[`
+		`"data\images\example.paa",`
+		`"data\images\example_small.paa",`
+		`[`
+			`"Intel Report Nr 332-Charlie",`
+			`"Lorem Ipsum dolor sit amet, etc etc"`
+		`],`
+		`"Lorem Ipsum",`
+		`"Search Files",`
+		`west,`
+		`true`
+	`]`
+	`] call LR_fnc_initInspectableIntel;`
