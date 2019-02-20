@@ -25,7 +25,7 @@ _notifySide - Optional: Notify the player's side through systemChat? (default: n
 ## Examples:
 
 [
-	this,
+this,
 	[
 		"data\images\example.paa",
 		"data\images\example_small.paa",
