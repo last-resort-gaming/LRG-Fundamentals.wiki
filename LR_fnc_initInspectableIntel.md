@@ -24,7 +24,7 @@ _notifySide - Optional: Notify the player's side through systemChat? (default: n
 
 ## Examples:
 
-`[
+[
 	this,
 	[
 		"data\images\example.paa",
@@ -38,4 +38,4 @@ _notifySide - Optional: Notify the player's side through systemChat? (default: n
 		west,
 		true
 	]
-] call LR_fnc_initInspectableIntel;`
+] call LR_fnc_initInspectableIntel;
