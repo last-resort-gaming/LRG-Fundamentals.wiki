@@ -63,7 +63,7 @@ We also include the following open source  external functions, modified to work 
 
 
 # What else does LRG Fundamentals do?
-The modules is only a part of what LRG Fundamentals can do. This mod also includes a library of functions that you can call from the editor. These functions can do things from setting players default radio frequencies by group to simulating air crashes. To see the growing list of Functions, check out the [url=https://bitbucket.org/MitchJC/lrg-fundamentals/wiki/browse/]Functions Library[/url] for a guide on how to use them.
+The modules is only a part of what LRG Fundamentals can do. This mod also includes a library of functions that you can call from the editor. These functions can do things from setting players default radio frequencies by group to simulating air crashes. To see the growing list of Functions, check out the [Documentation](https://last-resort-gaming.github.io/LRG-Fundamentals/docs) for a guide on how to use them.
 
 Example 1;
 `[_object, _title, _time, _sound] call LR_fnc_LaptopHoldActions;`
