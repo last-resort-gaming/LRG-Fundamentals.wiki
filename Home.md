@@ -67,6 +67,7 @@ The modules is only a part of what LRG Fundamentals can do. This mod also includ
 
 Example 1;
 `[_object, _title, _time, _sound] call LR_fnc_LaptopHoldActions;`
+
 Example 2:
 `[_vehicle, _detonationRadius, _proximityRadius, _secondaries, _announce, _announceInterval] call LR_fnc_IEDVehicle;`
 
